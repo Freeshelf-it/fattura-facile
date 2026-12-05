@@ -561,5 +561,7 @@ $$(".schede button")[2].addEventListener("click", () => $("#benvenuto").classLis
 if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("sw.js").catch(() => {});
 window.__fattura = { db: () => db, fattura, calcola, controllaSchema };
 </script>
+<!-- Contatore anonimo di FreeShelf: solo visite e utilizzi, niente cookie né dati personali (vedi https://freeshelf-it.github.io/conta.js) -->
+<script src="/conta.js" data-app="fattura-facile" defer></script>
 </body>
 </html>
