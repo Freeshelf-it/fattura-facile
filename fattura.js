@@ -1,6 +1,9 @@
 /* Fattura Facile – crea il file XML FatturaPA per chi è in regime forfettario (FreeShelf, licenza MIT).
    Formato: fattura ordinaria FPR12 (verso privati e aziende), specifiche tecniche dell'Agenzia delle Entrate.
-   Struttura identica nelle versioni dello schema 1.2.2, 1.2.3 (spec. 1.9 / 1.9.1) e 1.2.4 (spec. 1.10, dall'11/1/2027). */
+   Controllo con lo schema 1.2.4 (specifiche tecniche 1.10 del 20/11/2026, utilizzabili dall'11/1/2027).
+   Rispetto alla 1.2.2 cambiano solo i valori ammessi (TD29 e RF20 con la 1.2.3, RF21 con la 1.2.4) e i riferimenti
+   normativi nelle descrizioni: i campi usati qui (TD01, RF19, N2.2, TC22, bollo virtuale) restano identici.
+   RF19 nelle specifiche 1.10: "Regime forfetario (Artt. 232-243, D.Lgs. 117/2026)". */
 
 export const SOGLIA_BOLLO = 77.47;      // sopra questo importo non soggetto a IVA va il bollo da 2 € (DPR 642/1972, tariffa art. 13)
 export const BOLLO = 2;

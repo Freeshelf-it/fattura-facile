@@ -24,6 +24,6 @@ Fatture verso la Pubblica Amministrazione (richiedono formato FPA12 e firma), cl
 
 - `fattura.js` – calcoli, controlli (partita IVA, codice fiscale, IBAN) e creazione dell'XML
 - `index.html` – interfaccia, anteprima, archivio
-- `schema-fatturapa.xsd` – schema ufficiale FatturaPA 1.2.2 (i campi usati sono identici nelle versioni 1.2.3 e 1.2.4)
+- `schema-fatturapa.xsd` – schema ufficiale FatturaPA 1.2.4 (Schema_VFPR12_v1.2.4.xsd, specifiche tecniche 1.10 dell'Agenzia delle Entrate, 20 novembre 2026)
 
 Codice sotto licenza MIT. Non è consulenza fiscale: in caso di dubbi rivolgiti a un commercialista o a un CAF.
